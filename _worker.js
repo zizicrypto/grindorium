@@ -155,6 +155,7 @@ export default {
       '/writings/waking-at-3am': '/writings/waking-at-3am.html',
       '/wiki/sleep-debt': '/grindorium-wiki-sleep-debt.html',
       '/writings/gratitude-resistance': '/writings/gratitude-resistance.html',
+      '/writings/holiday-stress': '/writings/holiday-stress.html',
       '/privacy': '/privacy/index.html',
       '/terms': '/terms/index.html',
     };
