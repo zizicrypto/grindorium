@@ -693,7 +693,8 @@
     "/emotional-maturity"
    ],
    "publish_date": "2026-12-14",
-   "status": "staged"
+   "status": "published",
+   "published_on": "2026-12-15"
   },
   {
    "slug": "year-end-audit",
