@@ -707,7 +707,8 @@
     "/burnout"
    ],
    "publish_date": "2026-12-28",
-   "status": "staged"
+   "status": "published",
+   "published_on": "2026-12-28"
   },
   {
    "slug": "resolution-fatigue",

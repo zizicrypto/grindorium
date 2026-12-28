@@ -157,6 +157,7 @@ export default {
       '/writings/gratitude-resistance': '/writings/gratitude-resistance.html',
       '/writings/holiday-stress': '/writings/holiday-stress.html',
       '/writings/going-home-regression': '/writings/going-home-regression.html',
+      '/writings/year-end-audit': '/writings/year-end-audit.html',
       '/privacy': '/privacy/index.html',
       '/terms': '/terms/index.html',
     };
